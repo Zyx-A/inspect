@@ -1,5 +1,3 @@
-# Logs
-logs
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -13,13 +11,9 @@ dist
 dist-ssr
 coverage
 *.local
+/.local/
 
-/cypress/videos/
-/cypress/screenshots/
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
+.vscode
 .idea
 *.suo
 *.ntvs*
@@ -28,4 +22,5 @@ coverage
 *.sw?
 .env
 
+.eslintcache
 vite.config.{js,ts}.timestamp-*.mjs
